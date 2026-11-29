@@ -1,0 +1,685 @@
+/* Global Style */
+@font-face {
+    font-family: "ChakraPetch";
+    src: url(../Fonts/ChakraPetch-Medium.ttf);
+}
+
+@font-face {
+    font-family: "ChakraPetch-semi-bold";
+    src: url(../Fonts/ChakraPetch-SemiBold.ttf);
+}
+
+@font-face {
+    font-family: "ChakraPetch-bold";
+    src: url(../Fonts/ChakraPetch-Bold.ttf);
+}
+
+@font-face {
+    font-family: "ChakraPetch-light";
+    src: url(../Fonts/ChakraPetch-Light.ttf);
+}
+
+@font-face {
+    font-family: "daysOne";
+    src: url(../Fonts/DaysOne-Regular.ttf);
+}
+
+:root {
+    --main-color: #CBFE1C;
+    --background-color: #0B0E13;
+    --hover-social-color: #7F22FE;
+    --special-p-color: #959DAA;
+    --bg-form: #1E2939;
+    --bg-label-form: #364153;
+    --bg-navbar-links: #D1D5DC;
+}
+
+body {
+    margin: 0;
+    font-family: ChakraPetch;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: daysOne;
+}
+
+a,
+span {
+    display: inline-block;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    font-family: ChakraPetch-semi-bold;
+}
+
+ul {
+    padding-left: 0;
+}
+
+.p-top {
+    padding-top: 5rem;
+}
+
+.p-bottom {
+    padding-bottom: 5rem;
+}
+
+.t-color {
+    color: var(--main-color);
+}
+
+.p-color {
+    color: var(--special-p-color);
+}
+
+.bg-color {
+    background-color: var(--background-color);
+}
+
+.small-text {
+    font-size: .75rem;
+}
+
+/* ============================================== */
+
+/* NavBar Start */
+.navbar-toggler,
+.navbar-toggler:focus,
+.navbar-toggler:hover,
+.navbar-toggler:active {
+    border: none;
+    outline: none;
+    box-shadow: none;
+    background: transparent;
+}
+
+.nav-icon {
+    color: white;
+    border: none;
+}
+
+.nav-icon:hover {
+    color: var(--main-color);
+    border: none;
+}
+
+.navbar-brand {
+    pointer-events: none;
+}
+
+.navbar {
+    border-bottom: solid .0625rem rgb(30, 41, 57, 0.9);
+}
+
+.navbar-nav .nav-link {
+    color: var(--bg-navbar-links);
+}
+
+.navbar-nav .nav-link.active,
+.navbar-nav .nav-link.show,
+.nav-link:focus,
+.nav-link:hover {
+    color: var(--main-color);
+}
+
+.notification-icons i {
+    color: white;
+}
+
+.notification-icons i:hover {
+    color: var(--main-color);
+    cursor: pointer;
+}
+
+.btn-shine,
+.btn-shine:hover,
+.btn-shine:focus,
+.navbar form .btn-shine:active,
+.btn-shine2:hover,
+.hero-inner-left .btn-shine2:active {
+    background-color: var(--main-color);
+}
+
+.btn-shine {
+    font-family: ChakraPetch-bold;
+    background-size: 250% 100%;
+    background-image: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+    background-position: 200% 0;
+    transition: filter 0.3s ease, background-position 0.5s ease;
+    background-repeat: no-repeat;
+}
+
+.btn-shine:hover {
+    background-position: -50% 0;
+    filter: brightness(0.85);
+}
+
+/* NavBar End */
+
+/* ================================================================================= */
+
+/* Hero Section Start */
+.hero-secction {
+    background-image: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.85)),
+        url(../Images/hero-bg.jpg);
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    padding-bottom: 7.5rem;
+}
+
+.hero-inner-right {
+    width: 108%;
+    height: 60vh;
+    padding: 3px;
+    background: linear-gradient(to right, #CAFE1D, #08DF72);
+}
+
+.hero-pos-div {
+    bottom: 0;
+    left: 0;
+    transform: translate(-15%, 25%);
+    background-color: var(--background-color);
+    border: solid .0031rem rgb(54, 65, 83);
+}
+
+.hero-pos-div span {
+    color: var(--special-p-color);
+}
+
+.hero-inner-left h1 {
+    font-size: 3.75rem;
+    /* font-weight: 900; */
+}
+
+.hero-inner-left p {
+    color: var(--bg-navbar-links);
+}
+
+.btn-shine2 {
+    background-color: transparent;
+    color: var(--main-color);
+    font-family: ChakraPetch-bold;
+    background-size: 250% 100%;
+    border: solid .125rem var(--main-color);
+    background-image: linear-gradient(120deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+    background-position: 200% 0;
+    transition: filter 0.3s ease, background-position 0.5s ease;
+    background-repeat: no-repeat;
+}
+
+.btn-shine2:hover {
+    color: black;
+    background-position: -50% 0;
+    filter: brightness(0.85);
+}
+
+/* Hero Section End */
+
+/* ================================================================================= */
+
+/* Our Games Section Start */
+.our-games,
+.what-we-do,
+.our-team {
+    background-color: var(--background-color);
+}
+
+.our-games .main-span,
+.what-we-do .main-span,
+.our-team .main-span {
+    font-weight: 550;
+    letter-spacing: .25rem;
+}
+
+.section-line {
+    width: 4rem;
+    height: .125rem;
+    opacity: 1;
+    border: 0;
+    background: linear-gradient(to right, transparent, #CBFE1C, #CBFE1C);
+}
+
+.section-line:last-child {
+    background: linear-gradient(to left, transparent, #CBFE1C, #CBFE1C);
+}
+
+.carousel-arrow {
+    width: 3.4375rem;
+    height: 3.4375rem;
+    border: solid .125rem rgba(255, 255, 255, 0.6);
+    background-color: transparent;
+    color: rgba(255, 255, 255, 0.6);
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+.carousel-arrow:hover {
+    border-color: var(--main-color);
+}
+
+.carousel-arrow:hover i {
+    color: var(--main-color);
+}
+
+.carousel-btn {
+    padding: 1rem 2rem;
+    font-size: 1.125rem;
+    background-color: transparent;
+    color: var(--main-color);
+    font-family: ChakraPetch-bold;
+    border: solid .125rem var(--main-color);
+}
+
+.carousel-btn:hover,
+.our-games .carousel-btn:active {
+    cursor: pointer;
+    color: black;
+    background-color: var(--main-color);
+}
+
+.carousel-item .game-badge,
+.carousel-item .game-badge2 {
+    font-size: .75rem;
+    padding: .3125rem .75rem;
+}
+
+.carousel-item .game-badge-div {
+    top: 1rem;
+    left: 1rem;
+    transform: translateY(-1.875rem);
+    transition: 0.3s transform;
+}
+
+.carousel-item .game-text {
+    bottom: 1rem;
+    left: 1rem;
+    font-family: ChakraPetch-semi-bold;
+    transform: translateY(1.875rem);
+    transition: 0.3s transform;
+}
+
+.carousel-item .game-badge,
+.carousel-item .game-badge2 {
+    background-color: rgba(0, 0, 0, 0.5);
+}
+
+.game-inner {
+    border: solid .1875rem transparent;
+    transition: 0.25s border;
+}
+
+.game-inner img {
+    transition: 0.25s transform;
+    aspect-ratio: 4/3;
+}
+
+.game-inner:hover {
+    border-color: var(--main-color);
+    cursor: pointer;
+}
+
+.game-inner:hover img {
+    transform: scale(1.1);
+}
+
+.layer {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    z-index: 2;
+    background: linear-gradient(to top, rgb(203, 254, 28, 0.8), transparent 50%);
+    transition: 0.5 opacity
+}
+
+.game-inner:hover .layer {
+    opacity: 1;
+}
+
+.game-inner:hover .game-badge-div,
+.game-inner:hover .game-text {
+    transform: translateY(0);
+}
+
+/* Our Games Section End */
+
+/* ================================================================================= */
+
+/* What We Do Section Start */
+/* .what-we-do:after {
+    content: "";
+    background: linear-gradient(90deg, transparent, var(--main-color) 20%, var(--main-color) 80%, transparent);
+    width: 80%;
+    max-width: 600px;
+    height: 2px;
+    box-shadow: 0 0 10px var(--main-color), 0 0 20px #cbfe1c4d;
+    position: absolute;
+    bottom: 32%;
+    left: 50%;
+    transform: translate(-50%);
+} */
+
+.what-we-do-inner {
+    aspect-ratio: 4/4;
+    background-color: #1A1A1A;
+    border: solid 1px var(--bg-form);
+    transition: 0.25s border;
+}
+
+.what-we-do-icon-div {
+    background-color: var(--bg-form);
+    padding: 20px 18px;
+    transition: 0.25s background-color;
+}
+
+.what-we-do-icon-div i {
+    transition: 0.25s color;
+}
+
+.what-we-do-inner h3 {
+    text-shadow: .0781rem .0781rem white;
+}
+
+.row> :not(:nth-child(3)) .what-we-do-inner:hover,
+.row-2> :not(:nth-child(2)) .what-we-do-inner:hover {
+    border-color: var(--main-color);
+}
+
+.what-we-do-inner:hover .what-we-do-icon-div {
+    background-color: var(--main-color);
+}
+
+.what-we-do-inner:hover .what-we-do-icon-div i {
+    color: black;
+}
+
+.what-we-do-inner::after,
+.what-we-do-inner::before {
+    content: "";
+    position: absolute;
+    width: 1.75rem;
+    height: 1.75rem;
+    background-color: var(--main-color);
+    opacity: 0;
+    transition: 0.25s opacity, 0.25s transform;
+}
+
+.what-we-do-inner::after {
+    top: 1rem;
+    left: 1rem;
+    transform-origin: right bottom;
+    transform: translate(-50%, -50%);
+    clip-path: polygon(0 0, 100% 0, 0 100%);
+}
+
+.game-line {
+    background: linear-gradient(90deg, transparent, var(--main-color) 20%, var(--main-color) 80%, transparent);
+    width: 80%;
+    max-width: 600px;
+    height: 2px;
+    box-shadow: 0 0 10px var(--main-color), 0 0 20px #cbfe1c4d;
+}
+
+.what-we-do-inner::before {
+    bottom: 1rem;
+    right: 1rem;
+    transform-origin: left top;
+    transform: translate(50%, 50%);
+    clip-path: polygon(100% 0, 100% 100%, 0 100%);
+}
+
+.row> :not(:nth-child(3)) .what-we-do-inner:hover::after,
+.row> :not(:nth-child(3)) .what-we-do-inner:hover::before,
+.row-2> :not(:nth-child(2)) .what-we-do-inner:hover::after,
+.row-2> :not(:nth-child(2)) .what-we-do-inner:hover::before {
+    opacity: 1;
+    transform: translate(0, 0);
+}
+
+.track {
+    width: max-content;
+    animation: scroll 35s linear infinite;
+}
+
+@keyframes scroll {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-50%);
+    }
+}
+
+.reverse {
+    animation-direction: reverse;
+}
+
+.logos-section {
+    padding: 4rem;
+    background-image:
+        linear-gradient(to bottom, #0b0f1a 0%, transparent 30%, transparent 70%, #0b0f1a 100%),
+        radial-gradient(ellipse 40% 75% at center, rgb(160, 200, 26, 0.9) 0%, rgb(160, 200, 26, 0.9) 50%, transparent 100%);
+}
+
+/* What We Do Section End */
+
+/* ================================================================================= */
+
+/* Our Team Section Start */
+.our-team-inner::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 10;
+    pointer-events: none;
+    backdrop-filter: grayscale(100%);
+    -webkit-backdrop-filter: grayscale(100%);
+    transition: height 0.75s ease;
+}
+
+.our-team-inner:hover {
+    cursor: pointer;
+}
+
+.our-team-inner:hover::after {
+    height: 0;
+}
+
+.our-team-card-span {
+    transform: rotate(90deg);
+}
+
+.our-team-p {
+    font-size: .875rem;
+}
+
+/* Our Team Section End */
+
+/* ================================================================================= */
+
+/* Contact Us Section Start */
+.contact-us {
+    background-color: #0F1420;
+}
+
+.contact-us-inner {
+    background-color: var(--bg-form);
+    padding: 35px 30px;
+}
+
+.contact-us-inner .contact-icons {
+    width: 3.75rem;
+    height: 3.75rem;
+    border-radius: 50%;
+    background-color: var(--main-color);
+
+}
+
+.contact-us-inner h4 {
+    color: #F1F1F1;
+    text-shadow: .0781rem .0781rem #F1F1F1;
+}
+
+.connect-with-us {
+    background: linear-gradient(to right, #C7FD22, #8EF056, #26E070);
+    padding: 2rem 2.25rem;
+}
+
+
+.social-media-icon {
+    background-color: black;
+    transition: 0.25s;
+    width: 3.125rem;
+    height: 3.125rem;
+    border-radius: 50%;
+}
+
+.connect-with-us .social-media-icon:hover {
+    cursor: pointer;
+    background-color: rgb(0, 0, 0, 0.7);
+}
+
+.contact-us-info {
+    background-color: var(--bg-form);
+    padding: 2.5rem 2.25rem;
+}
+
+.contact-us-info h3 {
+    color: #F1F1F1;
+    text-shadow: .0625rem .0625rem #F1F1F1;
+}
+
+.contact-us-info label {
+    color: #BAC0C8;
+    font-size: .875rem;
+}
+
+.contact-us-info input,
+.contact-us-info textarea,
+.contact-us-info select {
+    padding: 0.75rem 1rem;
+    border: solid .0313rem #4A5565;
+    background-color: var(--bg-label-form);
+}
+
+.contact-us-info .btn-shine {
+    font-size: 1.125rem;
+    font-weight: bolder;
+}
+
+.contact-us-info p {
+    color: var(--special-p-color);
+    font-size: .875rem;
+}
+
+.contact-us-info .form-check-input {
+    background-color: white;
+    border: solid .1563rem transparent;
+    padding: 0.6rem;
+}
+
+.contact-us-info .form-check-input:checked,
+.contact-us-info .form-check-input[type="checkbox"]:checked {
+    background-color: #005CC8;
+    border-color: var(--main-color);
+    background-size: 120%;
+}
+
+.contact-us-info .form-check-input:focus {
+    border-color: var(--main-color);
+    box-shadow: none;
+}
+
+.contact-us-info form textarea {
+    resize: none;
+}
+
+.contact-us-info .form-control::placeholder {
+    color: var(--special-p-color);
+    opacity: 0.8;
+}
+
+.contact-us-info .form-control:focus,
+.contact-us-info .form-select:focus,
+.contact-us-info .form-select,
+.contact-us-info .form-control,
+.contact-us-info .form-control:active {
+    background-color: var(--bg-label-form);
+    box-shadow: none;
+}
+
+.contact-us-info .form-control:focus,
+.contact-us-info .form-select:focus,
+.contact-us-info .form-control:active {
+    border: solid 0.125rem var(--main-color);
+}
+
+/* Contact Us Section End */
+
+/* ================================================================================= */
+
+/* Footer Section Start */
+.footer {
+    background-color: var(--background-color);
+}
+
+.footer-icons i:hover,
+ul li:hover,
+.footer a:hover {
+    color: var(--main-color);
+}
+
+.footer h5 {
+    color: white;
+    text-shadow: .0313rem .0313rem white;
+}
+
+.footer-bottom {
+    border-top: solid .0625rem var(--bg-form);
+}
+
+/* Footer Section End */
+
+
+/* ============================================================ */
+
+@media (max-width: 75rem) {
+
+    .navbar:has(.navbar-collapse.show),
+    .navbar:has(.navbar-collapse.collapsing) {
+        border-bottom: 0;
+    }
+
+    .navbar-collapse {
+        border-top: solid .0625rem rgb(30, 41, 57, 0.9);
+        margin-top: .75rem;
+    }
+
+    .navbar-collapse .navbar-nav {
+        border-bottom: solid 0.0625rem rgb(30, 41, 57, 0.9);
+        padding-bottom: 1rem;
+        margin-bottom: 0.75rem;
+    }
+
+    .nav-item {
+        margin-top: 1.25rem;
+    }
+
+    .notification-icons span {
+        display: inline-block;
+    }
+
+    .navbar-collapse button {
+        width: 100%;
+    }
+}
